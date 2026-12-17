@@ -1,7 +1,7 @@
 buildscript {
     ext {
         kotlinVersion = '2.5.0'
-        tokenSupportVersion = '6.0.13'
+        tokenSupportVersion = '7.1.6'
     }
 }
 
